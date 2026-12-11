@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 382"
+  short_description: "三格冷幽默：把照片里的主体和动作改画成三步黑白分镜"
+  default_prompt: "Use $xxd-panel-382 to turn my photo into Deadpan Storyboard artwork."

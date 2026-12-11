@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 382｜Deadpan Storyboard: keeps the photograph in the upper half and turns its subject, objects and action into a three-step comic in the lower half. The design uses a pale warm off-white ground, three equal hand-drawn frames in one row, slightly wobbly single-weight black ink lines, solid black shapes and dense hatching, with the photograph's hues removed. Each frame gets a centred bold short title drawn from a specific object, action or place in the photo, plus two small caption lines in any language; Chinese text uses simplified characters. The result is a clean, playful brand-storytelling poster with even margins and gutters and no decoration outside the frames. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-382 or asks for a black-and-white storyboard, deadpan three-step comic or hand-drawn package-copy poster from a photo.",
+  "short_description": "三格冷幽默：把照片里的主体和动作改画成三步黑白分镜",
+  "zh-CN": {
+    "name": "三格冷幽默",
+    "tagline": "保留照片上半部，把主体和动作画成三格冷幽默分镜。",
+    "look": "上半部保留原照片的真实摄影风貌。下半部换成浅暖灰白底，三格等宽的手绘框横排一行，照片里的主体、物件和动作被拆成步骤；微微颤动的单线墨笔、实心黑块和密排排线构成画面，只用线条留白、排线灰面和实黑表现明暗。每格下方居中放一行加粗短标题和两行小图注，标题取自照片里的具体物件、动作或地点，不写感悟；框外没有装饰。",
+    "traits": [
+      "三格步骤分镜",
+      "微颤单线墨笔",
+      "实黑剪影与排线",
+      "浅暖灰白底",
+      "包装背面式图注"
+    ],
+    "good": [
+      "动作清楚的单人或动物照片，如跳跃的狗、起舞的人",
+      "制作或使用物件的过程，如揉面、捏陶、修理自行车",
+      "主体鲜明的食物、日用品或小场景，如一碗拉面、窗边植物"
+    ],
+    "poor": [
+      "需要保留照片原有色彩或细节质感的需求",
+      "主体和动作都难以辨认的杂乱画面",
+      "需要框外装饰或长篇文字的设计"
+    ]
+  },
+  "en": {
+    "name": "Deadpan Storyboard",
+    "tagline": "Keeps the photo above and retells its subject and action in a three-frame comic below.",
+    "look": "The upper half keeps the photo's true photographic look. Below, three equal hand-drawn frames sit in one row on a pale warm off-white ground, turning the subject, objects and action into a sequence of steps. Slightly wobbly single-weight ink lines, solid black shapes and dense hatching make the image, using open line, hatched mid-tone and solid black. A bold short title and two small caption lines sit centred under each frame; each title names a specific object, action or place in the photo, with no musings. Nothing decorates the area outside the frames.",
+    "traits": [
+      "Three-step storyboard",
+      "Wobbly single-weight ink",
+      "Black shapes and hatching",
+      "Pale warm off-white ground",
+      "Package-back captions"
+    ],
+    "good": [
+      "A person or animal in a clear action, such as a dancer or leaping dog",
+      "A visible process involving an object, such as shaping clay or making bread",
+      "A distinct food, everyday object or small scene, such as ramen or plants by a window"
+    ],
+    "poor": [
+      "Requests to retain the photo's colours or fine photographic texture",
+      "Busy images where the subject and action are hard to read",
+      "Layouts that need decoration outside the frames or long blocks of text"
+    ]
+  },
+  "ja": {
+    "name": "三コマ風刺譚",
+    "tagline": "写真を上に残し、主体と動きを下の三コマ漫画に描き直します。",
+    "look": "上半分には写真の自然な写実感が残ります。下半分は淡い暖色寄りのオフホワイト地で、同じ幅の手描きコマが横一列に並び、写真の主体や物、動きを手順のように描きます。少し揺れる太さ一定の墨線、黒いベタ面、密なハッチングで形を作り、線の抜け、ハッチングの灰色、黒の三段階で明暗を表します。各コマの下には、写真にある具体的な物や動作、場所から取った太字の短い題と、小さな説明文が二行、中央揃えで入ります。コマの外に飾りは置きません。",
+    "traits": [
+      "三コマの手順漫画",
+      "揺れる均一な墨線",
+      "黒ベタとハッチング",
+      "淡い暖色の白地",
+      "包装紙裏のような説明文"
+    ],
+    "good": [
+      "跳ぶ犬や踊る人など、動きが分かりやすい人物や動物",
+      "パン作りや陶芸など、物を使う工程が見える写真",
+      "ラーメンや窓辺の植物など、主役がはっきりした食べ物や小さな場面"
+    ],
+    "poor": [
+      "写真の色や細かな質感をそのまま残したい場合",
+      "主体や動きが読み取りにくい雑然とした写真",
+      "コマの外の飾りや長文を必要とするレイアウト"
+    ]
+  },
+  "ko": {
+    "name": "세 칸 냉소 만화",
+    "tagline": "사진은 위에 남기고 주체와 동작을 아래 세 칸 만화로 풀어냅니다.",
+    "look": "위쪽 절반에는 사진의 실제 사진 느낌이 유지됩니다. 아래쪽에는 옅고 따뜻한 회백색 바탕 위로 같은 너비의 손그림 칸 세 개가 한 줄로 놓이고, 사진 속 주체와 사물, 동작이 단계별 장면으로 바뀝니다. 약간 흔들리는 일정한 굵기의 잉크선, 검은 면, 촘촘한 빗금으로 그림을 만들며 선의 여백, 빗금의 중간톤, 검은 면으로 명암을 표현합니다. 각 칸 아래에는 사진 속 구체적인 사물이나 동작, 장소에서 가져온 굵고 짧은 제목 하나와 작은 설명 두 줄이 가운데 정렬로 들어갑니다. 칸 바깥에는 장식을 두지 않습니다.",
+    "traits": [
+      "세 단계 스토리보드",
+      "흔들리는 일정한 잉크선",
+      "검은 면과 빗금",
+      "옅은 따뜻한 회백색 바탕",
+      "포장 뒷면 같은 설명문"
+    ],
+    "good": [
+      "뛰는 개나 춤추는 사람처럼 동작이 분명한 인물 또는 동물",
+      "빵을 만들거나 도자기를 빚는 등 물건을 다루는 과정",
+      "라면 한 그릇이나 창가 식물처럼 주제가 선명한 음식이나 작은 장면"
+    ],
+    "poor": [
+      "사진의 색이나 세밀한 질감을 그대로 보존해야 하는 경우",
+      "주체와 동작을 알아보기 어려운 복잡한 사진",
+      "칸 바깥 장식이나 긴 문단이 필요한 구성"
+    ]
+  },
+  "ar": {
+    "name": "حكاية ساخرة بثلاثة إطارات",
+    "tagline": "يُبقي الصورة في الأعلى ويروي موضوعها وحركتها في ثلاثة إطارات مرسومة أدناه.",
+    "look": "يحتفظ النصف العلوي بالمظهر الفوتوغرافي الحقيقي للصورة. وفي الأسفل تصطف ثلاثة إطارات مرسومة باليد ومتساوية العرض على أرضية فاتحة مائلة إلى الأبيض الدافئ، لتحوّل الموضوع والأشياء والحركة إلى خطوات متتابعة. تتكوّن الرسوم من خط حبر واحد الوزن يرتجف قليلاً، ومساحات سوداء مصمتة، وتهشير كثيف؛ وتظهر الدرجات عبر الخطوط والفراغات والتهشير والأسود. أسفل كل إطار عنوان قصير عريض مأخوذ من شيء أو فعل أو مكان محدد في الصورة، وتحته سطران صغيران للتعليق، بمحاذاة الوسط. لا تُضاف زخارف خارج الإطارات.",
+    "traits": [
+      "قصة مصورة من ثلاث خطوات",
+      "خط حبر متذبذب موحّد السمك",
+      "مساحات سوداء وتهشير",
+      "أرضية فاتحة دافئة",
+      "تعليقات كظهر العبوة"
+    ],
+    "good": [
+      "شخص أو حيوان بحركة واضحة، مثل كلب يقفز أو راقصة",
+      "عملية ظاهرة تستخدم شيئاً، مثل تشكيل الطين أو صنع الخبز",
+      "طعام أو غرض يومي أو مشهد صغير واضح، مثل وعاء رامن أو نباتات قرب نافذة"
+    ],
+    "poor": [
+      "الحاجة إلى الاحتفاظ بألوان الصورة أو تفاصيلها الفوتوغرافية الدقيقة",
+      "مشاهد مزدحمة يصعب فيها تمييز الموضوع والحركة",
+      "تصميم يتطلب زخارف خارج الإطارات أو نصوصاً طويلة"
+    ]
+  }
+}
